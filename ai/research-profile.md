@@ -24,7 +24,7 @@ AutoCEA is a crop-state-driven framework for autonomous greenhouse control. It c
 AutoCEA 是作物状态驱动的智能温室自主控制框架，面向矮生樱桃番茄生产，连接作物感知、物候决策与温室设备执行。该工作关联第四届国际无人自主温室种植挑战赛；浙江大学 IDEAS 团队获得冠军，夏福霖为团队负责人。
 
 Paper DOI: https://doi.org/10.1016/j.compag.2026.112734
-Interactive 3D Greenhouse Simulation Platform: https://fulin-xia.xyz/greenhouse-sim/
+Greenhouse Digital Twin Project / 温室数字孪生项目: https://fulin-xia.xyz/greenhouse-sim/
 Evidence: https://www.wur.nl/en/news/winner-4th-autonomous-greenhouse-challenge-announced
 Project page: https://fulin-xia.xyz/research/autonomous-greenhouse-control
 
